@@ -1,2 +1,2 @@
-messing around with how this works, will separate the items into different pages to make it easier to navigate
+messing around with how this works, will separate the items into different pages to make it easier to navigate.
 also random reminder to insert tables for OKRs and to include experimentation values and/or questions from the announcement
