@@ -59,8 +59,11 @@ In order to protect company revenue and client personal data, an encryption of t
 Achieve a 90% Smooth Ownership Transfer and Authentication Rate via Blockchain for at Least One Quarter
 
 Goal: Validate company system process robustness to ensure reliable and seamless art ownership title transfers to clients.
+
 Experiment: Customer Support Analysis for Ownership Transfer Issues
+
 Purpose: Monitor Company to client ownership transference and analyze successful transfers through blockchain validation.
+
 Method:
 1) Track all customer support issues related to the ownership transfer.
 2) Analyze frequency, type of issues, and resolution times.
