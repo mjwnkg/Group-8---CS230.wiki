@@ -116,7 +116,8 @@ To measure this OKR, we will run regular tests on our AI-authentication system e
 
 While the OKR of enhancing the accuracy of our AI-authentication system to 96% percent within the next 6 months can garner a lot of trust in the platform, it also raises some ethical issues. Something that was lingering in my head were the biases within the AI algorithm that could lead to unfair identification of artworks. As algorithms are trained on specific datasets, this can reflect the biases present in the data that is used to build them. So if the system is trained on a limited dataset, it might favor certain artistic styles or creators. From this, intellectual property and ownership issues may also emerge, which is why over-reliance on AI could limit human judgment as artists might not build artwork to their full capabilities as the recognition process of AI might be lingering in the back of their minds.
 
-## **aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa**
+![image](https://github.com/user-attachments/assets/831f85f9-aca6-4a64-800c-1b99f01b441d)
+
 
 Customer: For customers they face a very minimal financial risk as they are only purchasing artwork or some sort of subscription service. In terms of their privacy risk this is high because their personal data, purchases, and history on this data can be exposed in the case of a breach. Regarding conflicting risk, it might be tough to trust a robot for art rather than a human being. As humans make art it is always unique, but a robot is trained, it doesn’t have a creative side to tap into, so people might want to just purchase human made art over AI ones. 
 
