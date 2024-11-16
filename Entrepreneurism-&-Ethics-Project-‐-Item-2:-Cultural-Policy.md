@@ -10,9 +10,9 @@ At AISource, our motivation comes from a deep commitment to creating a safe and 
 At the same time, we recognize potential risks in this field. We are mindful of the impact that AI could have on traditional artists, who may feel their roles are threatened. We also worry about the misuse of AI to produce harmful or misleading content. Protecting the rights of AI artists is also a priority, as any failure in our watermarking and licensing systems could compromise their ownership. These concerns drive us to maintain transparency, fairness, and respect in everything we do, ensuring that our systems are secure and our practices uphold the rights of all creators. By addressing these challenges thoughtfully, we aim to create a culture that values integrity, inclusivity, and trust—both within our team and in the broader art community.
 
 # C. Summary
-Transparency
-Inclusivity
-Creative Culture
-Artist Respect
-Open collaboration
-Security
+- Transparency
+- Inclusivity
+- Creative Culture
+- Artist Respect
+- Open Collaboration
+- Security
