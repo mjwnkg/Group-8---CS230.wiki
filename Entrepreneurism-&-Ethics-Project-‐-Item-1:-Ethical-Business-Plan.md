@@ -57,8 +57,8 @@ In order to protect company revenue and client personal data, an encryption of t
 ## C.5 Experimentation:
 
 Achieve a 90% Smooth Ownership Transfer and Authentication Rate via Blockchain for at Least One Quarter
-### Goal:
-Validate company system process robustness to ensure reliable and seamless art ownership title transfers to clients.
+
+Goal: Validate company system process robustness to ensure reliable and seamless art ownership title transfers to clients.
 Experiment: Customer Support Analysis for Ownership Transfer Issues
 Purpose: Monitor Company to client ownership transference and analyze successful transfers through blockchain validation.
 Method:
@@ -136,23 +136,22 @@ Based on the chosen OKR and the given ethical issues, we will implement a strong
 To measure the efficiency and effectiveness we could track the number and severity of data breaches that have occurred before and after the safeguard and this can be done by maintaining a record of incidents, and identifying the effectiveness log of before and after. We can also measure the speed and performance of the encryption and blockchain solutions  “By measuring latency, it is possible to measure the time that passes between the submission of a transaction and its confirmation or finalization. Similarly, by measuring throughput, one can get an insight into the number of transactions that can be processed within a second”[8]. Lastly, I would say the best way to measure the success of this safeguard is feedback from the artists and the community.
 
 ## C.5 Experimentation:
+
 Enhance AI-Authentication System Accuracy to 96% Within Six Months
+
 Goal: Validate and improve the robustness of the AI-authentication system to ensure reliable and accurate verification of artworks.
-
 Experiment: Monthly Testing of AI-Authentication System
-
 Purpose: Evaluate the system's accuracy, identify areas of improvement, and track progress toward achieving the target accuracy rate of 96%.
-
 Method:
-
 Create a test dataset with a mix of AI-generated art, human-made art, and known forgeries, ensuring diversity in styles and creators.
 Run monthly tests using the dataset and analyze system performance.
 Record metrics such as True Positives, True Negatives, False Positives, and False Negatives to measure accuracy.
 Compare monthly results to identify trends and improvements, adjusting the dataset and algorithm as necessary.
-Metrics to Analyze:
 
+Metrics to Analyze:
 Overall accuracy rate (percentage of correctly identified artworks).
 Rate of False Positives and False Negatives (percentage of misidentified artworks).
 Monthly improvements in accuracy and error reduction.
+
 Expected Outcome:
 Achieve consistent progress toward a 96% accuracy rate within six months, with reduced False Positives and False Negatives, ensuring the system reliably protects artwork authenticity.
