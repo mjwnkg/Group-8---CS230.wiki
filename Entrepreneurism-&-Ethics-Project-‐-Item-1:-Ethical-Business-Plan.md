@@ -83,33 +83,7 @@ To make sure that 100% of AI-generated images produced by AISource models featur
 
 Potential ethical impacts would be the sale of an artist’s artstyle after their death, the sale of an artist’s artstyle after the artist is found to be a terrible person, and potential blind spot uses.
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-Stakeholder
-Financial Risk
-Privacy Risk
-Conflicting Interest Risk
-violation of Rights Risk
-AISource Company
-medium
-low
-low
-low
-Customer/User
-low
-medium
-medium
-low
-Art Company (Studio)
-medium
-low
-medium
-low
-Artist (Individual Solo Artist)
-high
-low
-medium
-low
-
+![image](https://github.com/user-attachments/assets/6a9fc31f-7d76-4f1b-b382-570345206df9)
 
 AISource Company: Our financial risk is medium as some people may prefer to use the free version over paying, this could be a higher risk if many aren’t interested in the premium version. The privacy risk is low as we will have a database for AI models and other AI models that we don’t own but it doesn’t have any information regarding our company or employees. Conflicting interest is low as we wish to offer the people something free to use while giving them a benefit if they want to make AI images that have the permission of their desired artist, artstyle, art company, etc. Violations of rights are low as we will go through the required paperwork to make sure no one in the company is getting their rights violated, as well as making sure no one in the company violates another’s rights.
 
