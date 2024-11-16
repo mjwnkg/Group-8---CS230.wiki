@@ -1,5 +1,6 @@
 (WIP need new sources used for people websites in item 3, and anything else after item 1)
 
+# References:
 [1] "The DAO: What Was the DAO Hack?" Gemini Cryptopedia. https://www.gemini.com/cryptopedia/the-dao-hack-makerdao (accessed Oct. 15, 2024).
 
 [2] "Personal Data." General Data Protection Regulation (GDPR). https://gdpr-info.eu/issues/personal-data/ (accessed Oct. 7, 2024).
