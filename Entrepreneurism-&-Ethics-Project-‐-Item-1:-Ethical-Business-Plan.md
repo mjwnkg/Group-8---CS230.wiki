@@ -40,7 +40,8 @@ An example of how data over the blockchain could be compromised, was the Ethereu
 
 Ethical Impact Risk Table:
 
-## **aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa**
+![image](https://github.com/user-attachments/assets/6b0d9ff6-3eda-4adf-83dc-1fe20b7025a1)
+
 
 Client (Artists): Privacy risk is medium leveled, in that blockchain based technology that could potentially be compromised and expose their personal data/ownership data. Financial risk is low, as clients could face loss of personal data or ownership of their work (and therefore monetary value) if there is a system vulnerability or blockchain compromise.
 
