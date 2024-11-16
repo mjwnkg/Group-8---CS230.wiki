@@ -134,3 +134,25 @@ Governments: The governments don't really have any financial risk as they are th
 Based on the chosen OKR and the given ethical issues, we will implement a strong powered data encryption and ownership verification system to protect all sensitive information related to both artists and the customers[7] With the help of our data privacy experts, cybersecurity experts, and blockchain specialists, and software engineers the encryption will ensure that all personal data is securely stored on our AI cloud-based servers, and the ownership verification will use blockchain technology to create a never changing record of artwork ownership, ensuring that AI generated and human-created art pieces can be accurately tracked and authenticated[6].  Feedback is everything, so based on feedback from artists of the security and efficiency of the safeguard, our design team of our cybersecurity experts, blockchain developers, data privacy experts, software engineers, and feedback from artists will ensure the safeguard is up to standard.
 
 To measure the efficiency and effectiveness we could track the number and severity of data breaches that have occurred before and after the safeguard and this can be done by maintaining a record of incidents, and identifying the effectiveness log of before and after. We can also measure the speed and performance of the encryption and blockchain solutions  “By measuring latency, it is possible to measure the time that passes between the submission of a transaction and its confirmation or finalization. Similarly, by measuring throughput, one can get an insight into the number of transactions that can be processed within a second”[8]. Lastly, I would say the best way to measure the success of this safeguard is feedback from the artists and the community.
+
+## C.5 Experimentation:
+Enhance AI-Authentication System Accuracy to 96% Within Six Months
+Goal: Validate and improve the robustness of the AI-authentication system to ensure reliable and accurate verification of artworks.
+
+Experiment: Monthly Testing of AI-Authentication System
+
+Purpose: Evaluate the system's accuracy, identify areas of improvement, and track progress toward achieving the target accuracy rate of 96%.
+
+Method:
+
+Create a test dataset with a mix of AI-generated art, human-made art, and known forgeries, ensuring diversity in styles and creators.
+Run monthly tests using the dataset and analyze system performance.
+Record metrics such as True Positives, True Negatives, False Positives, and False Negatives to measure accuracy.
+Compare monthly results to identify trends and improvements, adjusting the dataset and algorithm as necessary.
+Metrics to Analyze:
+
+Overall accuracy rate (percentage of correctly identified artworks).
+Rate of False Positives and False Negatives (percentage of misidentified artworks).
+Monthly improvements in accuracy and error reduction.
+Expected Outcome:
+Achieve consistent progress toward a 96% accuracy rate within six months, with reduced False Positives and False Negatives, ensuring the system reliably protects artwork authenticity.
