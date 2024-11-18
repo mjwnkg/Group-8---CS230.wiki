@@ -17,8 +17,8 @@
 
 [8] Weston, G. (2024) A deep dive into blockchain latency and throughput, 101 Blockchains. Available at: https://101blockchains.com/blockchain-latency-and-throughput/ (Accessed: 12 October 2024).
 
-[9] “Kate Crawford.” Wikipedia, Wikimedia Foundation, 8 Oct. 2024, https://en.wikipedia.org/wiki/Kate_Crawford.
+[9] “Kate Crawford.” Wikipedia. https://en.wikipedia.org/wiki/Kate_Crawford (accessed Oct. 8, 2024).
 
-[10] “Sam Altman.” Wikipedia, Wikimedia Foundation, 18 Nov. 2024, https://en.wikipedia.org/wiki/Sam_Altman.
+[10] “Sam Altman.” Wikipedia. https://en.wikipedia.org/wiki/Sam_Altman (accessed Oct. 8, 2024).
 
-[11] “Fei-Fei Li.” Wikipedia, Wikimedia Foundation, 17 Nov. 2024, https://en.wikipedia.org/wiki/Fei-Fei_Li.
+[11] “Fei-Fei Li.” Wikipedia. https://en.wikipedia.org/wiki/Fei-Fei_Li (accessed Oct. 8, 2024).
