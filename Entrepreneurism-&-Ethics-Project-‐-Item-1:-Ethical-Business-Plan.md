@@ -100,6 +100,31 @@ Artist (Individual Solo Artist): Their financial risk is high as an individual a
 
 When it comes to accounts, we will make sure the user can enable 2 factor authentication, whether it be through an Authentication app, email code, or phone number. For individual solo artists, their financial risk is high and we were thinking of making it easier for them to get more profits, but since popularity depends on artist to artist, it would be hard to justify a great price other than slightly more than how much profits a studio or AI model from a company would get. “Owing to automation bias exhibited by people, an AI generated art that fails to justify subtleties of art movements can create bias in understanding history, in determining ownership of original artworks, and thereby hinder cultural preservation” [5]. Since we are working with artists to bring their artistry into AI, we want to make sure they get to regulate the AI model we make of their art and to include any more regulations or rules that they wish to impose on their AI model. In addition to making it clear when an AI art model was used by including a watermark in the AI image. In doing so we prevent harmful or unwanted and misinformative content from being made with their AI model.
 
+## C.5 Experimentation:
+
+Achieve At Least 80% of Viewers Indicating That They Can Easily See and Identify The Watermark 
+
+Goal: Validate and solidify AISource web browser extension in order to ensure AI image watermark is visible and is accurate at detecting images.
+
+Experiment: Monthly Testing of AISource Web Browser Extension
+
+Purpose: Evaluate our extension’s accuracy, identify areas that need improvement, and track the targeted accuracy of 80%.
+
+Expected Outcome: Achieve a consistent percent of success, at least 80%, for 10 out of 12 tests per year.
+
+Method:
+1. Create a test dataset that incorporates AI-generated art, human-made art, and well known art like The Mona Lisa or The Scream.
+2. Run monthly tests using said dataset, having people go over if the web browser extension is accurate at detecting AI images and if it detects any human-made art and popular art as AI.
+3. Display images with watermarks after monthly test to study participants and if they are able to tell if an image is AI through the watermark attached. In addition to telling if the watermark is visible on image at a quick glance and at a long look.
+4. Record if the extension detected True Positives, True Negatives, False Positives, and False Negatives for record keeping and keeping track of accuracy throughout the monthly experiments.
+5. Record whenever watermarks are visible or not visible to study participants, at a quick glance and long look.
+6. Compare to past and new results to look for trends and if the extension needs to be updated and/or modified accordingly.
+
+Metrics to Analyze:
+Overall accuracy at the end of the tests (% of correct identification of AI art and % of accurate watermarks visible to study participants; quick glance and long look).
+% of misidentified artworks.
+Changes and improvements made after and before each monthly test.
+
 OKR 3: 
 
 ## C.1 OKR:
