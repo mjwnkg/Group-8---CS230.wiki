@@ -7,9 +7,9 @@
 
 [3] CourtListener. 2024. Zhang v. Google LLC, 5:24-Cv-02531. (Oct. 9, 2024). Retrieved Oct. 15, 2024 from www.courtlistener.com/docket/68477933/zhang-v-google-llc/.
 
-[4] Blake Brittain. 2024. Google sued by US artists over AI image generator. (Apr. 29, 2024). Retrieved Oct. 15, 2024 from www.reuters.com/legal/litigation/google-sued-by-us-artists-over-ai-image-generator-2024-04-29/
+[4] B. Brittain. "Google sued by US artists over AI image generator." _Reuters_. www.reuters.com/legal/litigation/google-sued-by-us-artists-over-ai-image-generator-2024-04-29/ (accessed Oct. 15, 2024).
 
-[5] R. Srinivasan and K. Uchino, "Quantifying Confounding Bias in AI Generated Art: A Case Study," 2021 IEEE _International Conference on Systems, Man, and Cybernetics (SMC)_, Melbourne, Australia, 2021, pp. 1775-1782, doi: [10.1109/SMC52423.2021.9658705](https://ieeexplore-ieee-org.proxylib.csueastbay.edu/document/9658705).
+[5] R. Srinivasan and K. Uchino, "Quantifying Confounding Bias in AI Generated Art: A Case Study," _2021 IEEE International Conference on Systems, Man, and Cybernetics (SMC)_, Melbourne, Australia, 2021, pp. 1775-1782, doi: [10.1109/SMC52423.2021.9658705](https://ieeexplore-ieee-org.proxylib.csueastbay.edu/document/9658705) (accessed Oct. 15, 2024).
 
 [6] "What is Blockchain Authentication?" GeeksforGeeks. https://www.geeksforgeeks.org/what-is-blockchain-authentication/ (accessed Oct. 12, 2024). 
 
