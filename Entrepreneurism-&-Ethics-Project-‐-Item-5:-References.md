@@ -15,7 +15,7 @@
 
 [7] Cocoara, P. byZoran (2024) Data Encryption: Protecting sensitive information in the Digital age, Endpoint Protector Blog. Available at: https://www.endpointprotector.com/blog/data-encryption-protecting-sensitive-information/ (Accessed: 12 October 2024). 
 
-[8] Weston, G. (2024) A deep dive into blockchain latency and throughput, 101 Blockchains. Available at: https://101blockchains.com/blockchain-latency-and-throughput/ (Accessed: 12 October 2024).
+[8] Weston, G. "A Deep Dive into Blockchain Latency and Throughput." 101 Blockchains. https://101blockchains.com/blockchain-latency-and-throughput/ (accessed Oct. 12, 2024).
 
 [9] “Kate Crawford.” Wikipedia. https://en.wikipedia.org/wiki/Kate_Crawford (accessed Oct. 8, 2024).
 
