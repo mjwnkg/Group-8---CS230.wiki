@@ -53,7 +53,8 @@ A possible ethical issue that may arise from this OKR is related to privacy and 
 
 An example of how data over the blockchain could be compromised, was the Ethereum DAO incident of 2016 [1], where flaws in blockchain technology compromised decentralized systems and led to the theft of crypto currencies, showing the ability to lose data and money over the blockchain if it becomes compromised. The 2016 DAO case showed how open blockchain systems can potentially expose users to risks.
 
-![image](https://github.com/user-attachments/assets/ca8ad884-851f-41dc-b152-47fed19c8657)
+![image](https://github.com/user-attachments/assets/af9d4154-7eeb-473c-9067-f89f511e4c5c)
+
 
 Client (Artists): Privacy risk is medium leveled, in that blockchain based technology that could potentially be compromised and expose their personal data/ownership data. Financial risk is low, as clients could face loss of personal data or ownership of their work (and therefore monetary value) if there is a system vulnerability or blockchain compromise.
 
