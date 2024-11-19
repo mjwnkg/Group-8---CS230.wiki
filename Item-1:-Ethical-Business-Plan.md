@@ -58,7 +58,7 @@ An example of how data over the blockchain could be compromised, was the Ethereu
 
 Client (Artists): Privacy risk is medium leveled, in that blockchain based technology that could potentially be compromised and expose their personal data/ownership data. Financial risk is low, as clients could face loss of personal data or ownership of their work (and therefore monetary value) if there is a system vulnerability or blockchain compromise.
 
-AISource: The Company has a high risk of conflicting interests, where it balances the blockchain technology needing to be transparent, where clients need to ensure their personal data is private. Failing to protect client data will damage the company’s public trust and ultimately, its revenue.
+AISource: AISource has a high risk of conflicting interests, where it balances the blockchain technology needing to be transparent, where clients need to ensure their personal data is private. Failing to protect client data will damage the company’s public trust and ultimately, its revenue.
 
 Regulatory Officials: These stakeholders have some level of risk, as they are only involved in the validation of company processes regarding client data. They may have a conflicting interest between themselves and the company if the company fails to meet their regulatory requirements surrounding customer data, such as the GDPR [2].
 
