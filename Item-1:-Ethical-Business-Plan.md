@@ -137,9 +137,9 @@ Method:
 6. Compare to past and new results to look for trends and if the extension needs to be updated and/or modified accordingly.
 
 Metrics to Analyze:
-Overall accuracy at the end of the tests (% of correct identification of AI art and % of accurate watermarks visible to study participants; quick glance and long look).
-% of misidentified artworks.
-Changes and improvements made after and before each monthly test.
+- Overall accuracy at the end of the tests (% of correct identification of AI art and % of accurate watermarks visible to study participants; quick glance and long look).
+- % of misidentified artworks.
+- Changes and improvements made after and before each monthly test.
 
 ### OKR 3:
 Enhance AI-Authentication System Accuracy to 96% Within Six Months
@@ -147,16 +147,17 @@ Enhance AI-Authentication System Accuracy to 96% Within Six Months
 Goal: Validate and improve the robustness of the AI-authentication system to ensure reliable and accurate verification of artworks.
 Experiment: Monthly Testing of AI-Authentication System
 Purpose: Evaluate the system's accuracy, identify areas of improvement, and track progress toward achieving the target accuracy rate of 96%.
-Method:
-Create a test dataset with a mix of AI-generated art, human-made art, and known forgeries, ensuring diversity in styles and creators.
-Run monthly tests using the dataset and analyze system performance.
-Record metrics such as True Positives, True Negatives, False Positives, and False Negatives to measure accuracy.
-Compare monthly results to identify trends and improvements, adjusting the dataset and algorithm as necessary.
 
-Metrics to Analyze:
+Method:
+1. Create a test dataset with a mix of AI-generated art, human-made art, and known forgeries, ensuring diversity in styles and creators.
+2. Run monthly tests using the dataset and analyze system performance.
+3. Record metrics such as True Positives, True Negatives, False Positives, and False Negatives to measure accuracy.
+4. Compare monthly results to identify trends and improvements, adjusting the dataset and algorithm as necessary.
+
+- Metrics to Analyze:
 Overall accuracy rate (percentage of correctly identified artworks).
 Rate of False Positives and False Negatives (percentage of misidentified artworks).
 Monthly improvements in accuracy and error reduction.
 
-Expected Outcome:
+- Expected Outcome:
 Achieve consistent progress toward a 96% accuracy rate within six months, with reduced False Positives and False Negatives, ensuring the system reliably protects artwork authenticity.
