@@ -156,10 +156,10 @@ Method:
 3. Record metrics such as True Positives, True Negatives, False Positives, and False Negatives to measure accuracy.
 4. Compare monthly results to identify trends and improvements, adjusting the dataset and algorithm as necessary.
 
-- Metrics to Analyze:
-Overall accuracy rate (percentage of correctly identified artworks).
-Rate of False Positives and False Negatives (percentage of misidentified artworks).
-Monthly improvements in accuracy and error reduction.
+Metrics to Analyze:
+- Overall accuracy rate (percentage of correctly identified artworks).
+- Rate of False Positives and False Negatives (percentage of misidentified artworks).
+- Monthly improvements in accuracy and error reduction.
 
-- Expected Outcome:
-Achieve consistent progress toward a 96% accuracy rate within six months, with reduced False Positives and False Negatives, ensuring the system reliably protects artwork authenticity.
+Expected Outcome:
+- Achieve consistent progress toward a 96% accuracy rate within six months, with reduced False Positives and False Negatives, ensuring the system reliably protects artwork authenticity.
