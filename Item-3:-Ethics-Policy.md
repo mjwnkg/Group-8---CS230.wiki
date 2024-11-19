@@ -1,9 +1,9 @@
 # A. Core Items
 
-We want to be thought of as safe, secure, transparent, and ethical AI-generated art through collaboration with both foundational human artists and AI artists
-Be a sort of gateway to make AI art more acceptable for the general public while preventing AI art for misinformative or harmful use
-We want to make AI art approachable in an ethical sense so the idea of ownership, official or not, and “is it AI?” can be answered just by looking at our AI images and how it is made
-We want companies/artists to get a say in how their art is shown through AI while making sure it meets their standards
+- We want to be thought of as safe, secure, transparent, and ethical AI-generated art through collaboration with both foundational human artists and AI artists
+- Be a sort of gateway to make AI art more acceptable for the general public while preventing AI art for misinformative or harmful use
+- We want to make AI art approachable in an ethical sense so the idea of ownership, official or not, and “is it AI?” can be answered just by looking at our AI images and how it is made
+- We want companies/artists to get a say in how their art is shown through AI while making sure it meets their standards
 
 # B. Board	
 
