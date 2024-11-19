@@ -145,7 +145,9 @@ Metrics to Analyze:
 Enhance AI-Authentication System Accuracy to 96% Within Six Months
 
 Goal: Validate and improve the robustness of the AI-authentication system to ensure reliable and accurate verification of artworks.
+
 Experiment: Monthly Testing of AI-Authentication System
+
 Purpose: Evaluate the system's accuracy, identify areas of improvement, and track progress toward achieving the target accuracy rate of 96%.
 
 Method:
