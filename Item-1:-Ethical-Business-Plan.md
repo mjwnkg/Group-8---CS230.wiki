@@ -53,6 +53,14 @@ A possible ethical issue that may arise from this OKR is related to privacy and 
 
 An example of how data over the blockchain could be compromised, was the Ethereum DAO incident of 2016 [1], where flaws in blockchain technology compromised decentralized systems and led to the theft of crypto currencies, showing the ability to lose data and money over the blockchain if it becomes compromised. The 2016 DAO case showed how open blockchain systems can potentially expose users to risks.
 
+![image](https://github.com/user-attachments/assets/ca8ad884-851f-41dc-b152-47fed19c8657)
+
+Client (Artists): Privacy risk is medium leveled, in that blockchain based technology that could potentially be compromised and expose their personal data/ownership data. Financial risk is low, as clients could face loss of personal data or ownership of their work (and therefore monetary value) if there is a system vulnerability or blockchain compromise.
+
+Artify AI: The Company has a high risk of conflicting interests, where it balances the blockchain technology needing to be transparent, where clients need to ensure their personal data is private. Failing to protect client data will damage the company’s public trust and ultimately, its revenue.
+
+Regulatory Officials: These stakeholders have some level of risk, as they are only involved in the validation of company processes regarding client data. They may have a conflicting interest between themselves and the company if the company fails to meet their regulatory requirements surrounding customer data, such as the GDPR [2].
+
 ### OKR 2:
 Potential ethical impacts would be the sale of an artist’s artstyle after their death, the sale of an artist’s artstyle after the artist is found to be a terrible person, and potential blind spot uses.
 
